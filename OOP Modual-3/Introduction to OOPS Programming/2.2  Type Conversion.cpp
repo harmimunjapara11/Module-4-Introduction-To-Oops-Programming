@@ -1,0 +1,17 @@
+//o Write a C++ program that performs both implicit and explicit type conversions and prints the results.
+
+#include<iostream>
+using namespace std;
+
+int main()
+{
+	int a = 5;
+	double b = a; 
+	
+	double x = 9.48;
+	int y = int(x); 
+	
+	cout << "Implicit Conversion: " << a << " -> " << b << endl;
+    cout << "Explicit Conversion: " << x << " -> " << y << endl;
+	return 0;
+}
